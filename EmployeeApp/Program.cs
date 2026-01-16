@@ -5,6 +5,9 @@ namespace EmployeeApp
     {
         static void Main(string[] args)
         {
+            #region Git Demo
+            Console.WriteLine("Testing git chnages");
+            #endregion
             try
             {
                 ConfirmEmployee ce = new ConfirmEmployee("Kaviya", "Chennai", "Manager", 1000);

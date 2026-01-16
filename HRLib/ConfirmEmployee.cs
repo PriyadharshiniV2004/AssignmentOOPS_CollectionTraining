@@ -14,7 +14,7 @@ namespace HRLib
 			set {
 				if (Basic < 5000)
 				{
-					throw new MinimumBasicException("Basic pay is very low");
+					throw new MinimumBasicException("Basic pay is very low! Donot expect withdraw");
 				}
 				else
 				{ basic = value; } 

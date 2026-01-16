@@ -35,7 +35,7 @@
 
 		public override string ToString()
 		{
-			return $"the name of the employee is {Name} , the address is {Address} , Empno is{Eno}";
+			return $"the name of the employee is {Name} , the address is {Address} , Empno is {Eno}";
 		}
 		
 		
