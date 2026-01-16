@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EmployeeApp/HRAPP.csproj" />
+  <Project Path="HRLib/HRLib.csproj" />
+</Solution>
